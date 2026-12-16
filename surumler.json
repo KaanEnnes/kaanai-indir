@@ -1,13 +1,13 @@
 {
   "sesli-komut": {
-    "surum": "1.0",
-    "kod": 1,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/sesli-komut-v1.0/SesliKomut.apk",
-    "quest": "https://github.com/KaanEnnes/kaanai-indir/releases/download/sesli-komut-v1.0/SesliKomut-Quest.zip",
+    "surum": "1.1",
+    "kod": 2,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/sesli-komut-v1.1/SesliKomut.apk",
+    "quest": "https://github.com/KaanEnnes/kaanai-indir/releases/download/sesli-komut-v1.1/SesliKomut-Quest.zip",
     "sha256": {
-      "android": "937607f0d6ef8b2e0cb608a06302941cd7f6dd64810102acc01f6197512454f3",
-      "quest": "f8caa2a7b2800edecfb1a2a09b47b9cf12e6b9e2d4bf02b86bed3992edd73e6c"
+      "android": "a8f3f967452639a0af7e2926eb58d5000e14d3572f2ca6f3e20ff91860ed104b",
+      "quest": "1e81329eb188cf7844735f76d5bb65ede45daaff0b30c0fd0b51d7dad66a53d0"
     },
-    "notlar": "İlk sürüm."
+    "notlar": "Otomatik güncelleme eklendi: uygulama açılışta yeni sürümü indirip kurulum ekranını açar. 1.0 kullananlar bu sürümü bir kez kur.ps1 ile kurmalı."
   }
 }
