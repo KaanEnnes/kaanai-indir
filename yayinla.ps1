@@ -25,7 +25,9 @@ $ErrorActionPreference = 'Stop'
 
 function Invoke-Checked {
     param([string]$Command, [string[]]$Arguments)
-    & $Command @Arguments
+    # git/gh uyarıları (ör. satır sonu) stderr'e yazar; hata yalnızca çıkış kodundan anlaşılır.
+    $ErrorActionPreference = 'Continue'
+    & $Command @Arguments 2>&1 | ForEach-Object { if ($_ -is [System.Management.Automation.ErrorRecord]) { Write-Host $_.ToString() } else { $_ } }
     if ($LASTEXITCODE -ne 0) {
         throw "$Command $($Arguments -join ' ') başarısız oldu (çıkış kodu $LASTEXITCODE)."
     }
