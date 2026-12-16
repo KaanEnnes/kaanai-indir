@@ -33,6 +33,82 @@ function Invoke-Checked {
     }
 }
 
+function Find-Aapt2 {
+    $command = Get-Command aapt2 -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($command) { return $command.Path }
+
+    $candidates = foreach ($root in @($env:ANDROID_HOME, $env:ANDROID_SDK_ROOT, 'C:\Android\Sdk')) {
+        if (-not $root) { continue }
+        $buildTools = Join-Path $root 'build-tools'
+        if (-not (Test-Path -LiteralPath $buildTools -PathType Container)) { continue }
+        foreach ($directory in Get-ChildItem -LiteralPath $buildTools -Directory) {
+            if ($directory.Name -notmatch '^([0-9]+\.[0-9]+\.[0-9]+)(?:-rc([0-9]+))?$') { continue }
+            $version = [version]$Matches[1]
+            $revision = if ($Matches[2]) { [int]$Matches[2] } else { [int]::MaxValue }
+            $path = Join-Path $directory.FullName 'aapt2.exe'
+            if (Test-Path -LiteralPath $path -PathType Leaf) {
+                [pscustomobject]@{ Path = $path; Version = $version; Revision = $revision }
+            }
+        }
+    }
+    $latest = $candidates | Sort-Object Version, Revision -Descending | Select-Object -First 1
+    if ($latest) { return $latest.Path }
+
+    throw 'APK doğrulaması için aapt2 zorunlu. PATH veya Android SDK build-tools klasörlerinde bulunamadı.'
+}
+
+function Get-ApkBadging {
+    param([string]$Aapt2, [string]$Path, [string]$Location)
+
+    $badging = @(Invoke-Checked $Aapt2 @('dump', 'badging', $Path))
+    $versionCode = 0L
+    if ($badging.Count -eq 0 -or
+        $badging[0] -cnotmatch "\Apackage: name='([^']+)' versionCode='([0-9]+)' versionName='([^']*)'" -or
+        -not [long]::TryParse($Matches[2], [ref]$versionCode)) {
+        throw "${Location}: aapt2 çıktısının ilk satırından APK paket bilgisi okunamadı."
+    }
+
+    [pscustomobject]@{
+        Location = $Location
+        Name = $Matches[1]
+        VersionCode = $versionCode
+        VersionName = $Matches[3]
+    }
+}
+
+function Get-PublishedApkBadging {
+    param([System.IO.FileInfo[]]$Files)
+
+    $aapt2 = $null
+    foreach ($file in $Files) {
+        if ($file.Extension -eq '.apk') {
+            if (-not $aapt2) { $aapt2 = Find-Aapt2 }
+            Get-ApkBadging -Aapt2 $aapt2 -Path $file.FullName -Location $file.Name
+        } elseif ($file.Extension -eq '.zip') {
+            Add-Type -AssemblyName System.IO.Compression.FileSystem
+            $archive = [IO.Compression.ZipFile]::OpenRead($file.FullName)
+            try {
+                foreach ($entry in $archive.Entries) {
+                    if ($entry.FullName -notmatch '\.apk\z') { continue }
+                    if (-not $aapt2) { $aapt2 = Find-Aapt2 }
+                    $tempDir = [IO.Directory]::CreateDirectory(
+                        (Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString('N'))))
+                    $apkPath = Join-Path $tempDir.FullName 'paket.apk'
+                    try {
+                        [IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $apkPath)
+                        Get-ApkBadging -Aapt2 $aapt2 -Path $apkPath -Location "$($file.Name) / $($entry.FullName)"
+                    } finally {
+                        if ([IO.File]::Exists($apkPath)) { [IO.File]::Delete($apkPath) }
+                        $tempDir.Delete()
+                    }
+                }
+            } finally {
+                $archive.Dispose()
+            }
+        }
+    }
+}
+
 function Format-Json {
     param($Value, [int]$Level = 0)
 
@@ -190,25 +266,57 @@ try {
         $files.Add($type, $file)
     }
 
+    $hasCode = $PSBoundParameters.ContainsKey('Kod')
+    $firstApk = $null
+    foreach ($apk in Get-PublishedApkBadging -Files @($files.Values)) {
+        if ($Kuru) {
+            Write-Host "$($apk.Location) — APK paket adı: $($apk.Name), versionCode: $($apk.VersionCode), versionName: $($apk.VersionName)"
+        }
+        if ($hasCode -and $apk.VersionCode -ne $Kod) {
+            throw "$($apk.Location): APK versionCode $($apk.VersionCode), -Kod $Kod"
+        }
+        if ($firstApk -and ($apk.Name -cne $firstApk.Name -or $apk.VersionCode -ne $firstApk.VersionCode)) {
+            throw "$($apk.Location): APK paket adı ve versionCode, $($firstApk.Location) ile aynı olmalı."
+        }
+        if ($apk.VersionName -cne $Surum) {
+            Write-Warning "$($apk.Location): APK versionName '$($apk.VersionName)', -Surum '$Surum' ile aynı değil."
+        }
+        if (-not $firstApk) { $firstApk = $apk }
+    }
+    if (-not $hasCode -and $firstApk) {
+        $Kod = $firstApk.VersionCode
+        $hasCode = $true
+        Write-Host "APK versionCode $Kod otomatik olarak kod değeri olarak kullanılıyor."
+    }
+
     if ($GizliTaramayiAtla) {
         Write-Warning 'Gizli bilgi taraması -GizliTaramayiAtla ile atlandı.'
     } else {
         Invoke-SecretScan -Files @($files.Values)
     }
 
-    Invoke-Checked gh @('auth', 'status', '--hostname', 'github.com') | Out-Host
     if (-not $Kuru) {
         $status = Invoke-Checked git @('status', '--porcelain')
         if ($status) { throw 'Depo temiz değil. Önce yerel değişiklikleri tamamlayın.' }
         Invoke-Checked git @('pull', '--ff-only')
     }
+    $jsonPath = Join-Path $PSScriptRoot 'surumler.json'
+    $existing = ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($jsonPath, $utf8))
+    if ($existing -isnot [pscustomobject]) { throw 'surumler.json bir JSON nesnesi içermelidir.' }
+
+    $currentCode = $existing.$Uygulama.kod
+    if ($null -ne $currentCode -and (-not $hasCode -or $Kod -le $currentCode)) {
+        throw "$Uygulama için yeni kod büyük olmalı (mevcut kod: $currentCode)."
+    }
+
+    Invoke-Checked gh @('auth', 'status', '--hostname', 'github.com') | Out-Host
     $localTag = Invoke-Checked git @('tag', '--list', $tag)
     if ($localTag) { throw "Etiket zaten var: $tag" }
     $remoteTag = Invoke-Checked git @('ls-remote', '--tags', "https://github.com/$repo.git", "refs/tags/$tag")
     if ($remoteTag) { throw "GitHub etiketi zaten var: $tag" }
 
     $entry = [ordered]@{ surum = $Surum }
-    if ($PSBoundParameters.ContainsKey('Kod')) { $entry.Add('kod', $Kod) }
+    if ($hasCode) { $entry.Add('kod', $Kod) }
     $hashes = [ordered]@{}
     $hashLines = foreach ($type in $files.Keys) {
         $file = $files[$type]
@@ -222,10 +330,6 @@ try {
     $entry.Add('notlar', $Notlar)
     $fence = [string][char]96 * 3
     $releaseNotes = (@($Notlar, '', 'SHA-256', $fence) + @($hashLines) + @($fence, '')) -join "`n"
-
-    $jsonPath = Join-Path $PSScriptRoot 'surumler.json'
-    $existing = ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($jsonPath, $utf8))
-    if ($existing -isnot [pscustomobject]) { throw 'surumler.json bir JSON nesnesi içermelidir.' }
 
     $versions = [ordered]@{}
     foreach ($property in $existing.PSObject.Properties) {

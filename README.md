@@ -28,7 +28,7 @@ Dosya adlarını sürümler arasında sabit tut. Windows PowerShell 5.1'de depo 
 
 Çıktıyı kontrol ettikten sonra temiz bir depoda aynı komutu `-Kuru` olmadan çalıştır. Betik önce GitHub Release'i ve dosyalarını yayımlar, ardından `surumler.json` değişikliğini commit edip gönderir. Yol listesinde APK Android, EXE/MSI/ZIP Windows olarak algılanır. Quest için hashtable kullan.
 
-Betik yalnızca türle uyumlu APK, EXE, MSI ve ZIP dosyalarını ve ASCII harf veya rakamla başlayan, devamında yalnızca ASCII harf, rakam, nokta, alt çizgi ve kısa çizgi bulunan adları kabul eder. `-Kuru` dahil ZIP ve APK içerikleri gizli bilgiler için taranır, kişisel yollar uyarı verir ve `-GizliTaramayiAtla` taramayı uyarıyla devre dışı bırakır.
+Betik yalnızca türle uyumlu APK, EXE, MSI ve ZIP dosyalarını ve ASCII harf veya rakamla başlayan, devamında yalnızca ASCII harf, rakam, nokta, alt çizgi ve kısa çizgi bulunan adları kabul eder. APK’ların (ZIP içindekiler dahil) paket adı ve versionCode’u `aapt2` ile okunur; `-Kod` verilmezse APK’dan alınır, verilirse eşleşmesi ve önceki sürümden büyük olması gerekir. `-Kuru` dahil ZIP ve APK içerikleri gizli bilgiler için taranır, kişisel yollar uyarı verir ve `-GizliTaramayiAtla` taramayı uyarıyla devre dışı bırakır.
 
 ## Güvenlik
 
