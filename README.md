@@ -18,6 +18,18 @@
 - Yeni sürümde `kaanai-hub` deposundaki ilgili sayfanın `data-*` özniteliklerinde ve indirme listesinde etiketi güncelle.
 - Release notuna her dosyanın SHA-256 değerini yaz.
 
+## Yeni sürüm yayınlama
+
+Dosya adlarını sürümler arasında sabit tut. Windows PowerShell 5.1'de depo klasöründen önce kuru çalıştır:
+
+```powershell
+.\yayinla.ps1 -Uygulama sesli-komut -Surum 1.1 -Kod 2 -Dosya @{android='..\SesliKomut.apk'; quest='..\SesliKomut-Quest.zip'} -Notlar 'Otomatik güncelleme eklendi.' -Kuru
+```
+
+Çıktıyı kontrol ettikten sonra temiz bir depoda aynı komutu `-Kuru` olmadan çalıştır. Betik önce GitHub Release'i ve dosyalarını yayımlar, ardından `surumler.json` değişikliğini commit edip gönderir. Yol listesinde APK Android, EXE/MSI/ZIP Windows olarak algılanır. Quest için hashtable kullan.
+
+Betik yalnızca türle uyumlu APK, EXE, MSI ve ZIP dosyalarını ve ASCII harf veya rakamla başlayan, devamında yalnızca ASCII harf, rakam, nokta, alt çizgi ve kısa çizgi bulunan adları kabul eder. `-Kuru` dahil ZIP ve APK içerikleri gizli bilgiler için taranır, kişisel yollar uyarı verir ve `-GizliTaramayiAtla` taramayı uyarıyla devre dışı bırakır.
+
 ## Güvenlik
 
 Dosyaları yalnızca bu depodan veya kaanai.site üzerinden indir. Windows ve Android, bilinmeyen kaynak uyarısı verebilir.
