@@ -11,12 +11,12 @@
     "notlar": "Otomatik güncelleme eklendi: uygulama açılışta yeni sürümü indirip kurulum ekranını açar. 1.0 kullananlar bu sürümü bir kez kur.ps1 ile kurmalı."
   },
   "telefon-asistani": {
-    "surum": "1.1.9",
-    "kod": 109,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/telefon-asistani-v1.1.9/TelefonAsistani.apk",
+    "surum": "1.1.10",
+    "kod": 110,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/telefon-asistani-v1.1.10/TelefonAsistani.apk",
     "sha256": {
-      "android": "c90d2a05c0754ea2c6da6c71818af3c9ee4c42b3b00d4ec67d8e8142305b6e54"
+      "android": "43e5afb202be19f0a9e475e80ce2a079a587c5c467a484b649755a3b1de3e4ea"
     },
-    "notlar": "Türkçe sesler (Fahrettin, Dfki, Fettah) artık uygulamanın içinde, indirme gerekmez. Güncelleme denetimi engelli ağlarda yedek adresleri dener ve hatanın nedenini yazar. Güç tuşuyla ekrandakiler hakkında soru sorma."
+    "notlar": "Tablette açılınca kapanma sorununa karşı düzeltmeler: doğal ses güvenli yükleniyor, sorun olursa Android sesine geçiyor; hata olursa nedeni Ayarlar > Son hata'da görünüyor."
   }
 }
