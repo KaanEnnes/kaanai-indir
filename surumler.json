@@ -9,5 +9,14 @@
       "quest": "1e81329eb188cf7844735f76d5bb65ede45daaff0b30c0fd0b51d7dad66a53d0"
     },
     "notlar": "Otomatik güncelleme eklendi: uygulama açılışta yeni sürümü indirip kurulum ekranını açar. 1.0 kullananlar bu sürümü bir kez kur.ps1 ile kurmalı."
+  },
+  "telefon-asistani": {
+    "surum": "1.1.6",
+    "kod": 106,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/telefon-asistani-v1.1.6/TelefonAsistani.apk",
+    "sha256": {
+      "android": "4c1db68c5b28a64a6ab674ce657090bafb7d35800a0d3118f97dcb6234decd25"
+    },
+    "notlar": "Tablette de çalışır, Gemini yerine varsayılan asistan yapılabilir. Spotify'da şarkı adıyla çalma, \"bugünün listesini çıkar\", otomatik güncelleme ve siyah-turuncu görünüm."
   }
 }
