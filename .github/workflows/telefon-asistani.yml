@@ -1,0 +1,51 @@
+name: Telefon Asistanı yayımla
+
+# Bu dal yalnızca yayımlanacak APK'yı parçalar hâlinde taşır (GitHub 100 MB dosya sınırı) ve her
+# seferinde baştan yazılır. Dala gönderilince: parçalar birleştirilir, SHA-256 meta.json ile
+# karşılaştırılır, telefon-asistani-v<sürüm> sürümü TelefonAsistani.apk ile yayımlanır ve
+# main'deki surumler.json'da yalnızca "telefon-asistani" girdisi güncellenir.
+on:
+  push:
+    branches: [telefon-asistani-apk]
+
+permissions:
+  contents: write
+
+jobs:
+  yayimla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: apk
+      - name: Sürümü yayımla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          surum=$(jq -r .surum apk/meta.json)
+          kod=$(jq -r .kod apk/meta.json)
+          beklenen=$(jq -r .sha256 apk/meta.json)
+          notlar=$(jq -r .notlar apk/meta.json)
+          cat apk/TelefonAsistani.apk.part* > TelefonAsistani.apk
+          sha=$(sha256sum TelefonAsistani.apk | cut -d' ' -f1)
+          [ "$sha" = "$beklenen" ] || { echo "SHA-256 tutmuyor: $sha"; exit 1; }
+          tag="telefon-asistani-v$surum"
+          if ! gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" TelefonAsistani.apk -R "$GITHUB_REPOSITORY" --target main \
+              --title "Telefon Asistanı $surum" --notes "$notlar
+
+          SHA-256 (TelefonAsistani.apk): $sha"
+          fi
+          git clone -q --depth 1 --branch main "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" main
+          cd main
+          url="https://github.com/${GITHUB_REPOSITORY}/releases/download/$tag/TelefonAsistani.apk"
+          jq --arg s "$surum" --argjson k "$kod" --arg u "$url" --arg h "$sha" --arg n "$notlar" \
+            '.["telefon-asistani"] = {surum: $s, kod: $k, android: $u, sha256: {android: $h}, notlar: $n}' \
+            surumler.json > surumler.tmp && mv surumler.tmp surumler.json
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add surumler.json
+          git commit -q -m "Telefon Asistanı $surum"
+          git push -q origin main
