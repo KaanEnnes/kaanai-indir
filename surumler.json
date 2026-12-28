@@ -26,5 +26,13 @@
       "windows": "17d4443f29a8ebc7eb56954f8d5d132f9d6885add655456b1607ad5f2d2ef741"
     },
     "notlar": "Thalvex Launcher, Windows 10 (1903) ve 11, 64 bit. Oyunları kurar, günceller ve açar. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
+  },
+  "silent-project": {
+    "surum": "0.1.3",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.3/SILENT-PROJECT-Setup.exe",
+    "sha256": {
+      "windows": "ed4d07ee3505a140b816d4936b379bc66805612c438514bc19419035d91f7310"
+    },
+    "notlar": "Silent Project açık beta, Windows 10/11 (64 bit). Aynı odada oynamak için herkeste aynı sürüm olmalı. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
   }
 }
