@@ -17,6 +17,14 @@
     "sha256": {
       "android": "43e5afb202be19f0a9e475e80ce2a079a587c5c467a484b649755a3b1de3e4ea"
     },
-    "notlar": "Tablette açılınca kapanma sorununa karşı düzeltmeler: doğal ses güvenli yükleniyor, sorun olursa Android sesine geçiyor; hata olursa nedeni Ayarlar > Son hata'da görünüyor."
+    "notlar": "Tablette açılınca kapanma sorununa karşı düzeltmeler: doğal ses güvenli yükleniyor, sorun olursa Android sesine geçiyor; hata olursa nedeni Ayarlar \u003e Son hata\u0027da görünüyor."
+  },
+  "thalvex-launcher": {
+    "surum": "0.1.3",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/thalvex-launcher-v0.1.3/Thalvex-Launcher-Setup.exe",
+    "sha256": {
+      "windows": "17d4443f29a8ebc7eb56954f8d5d132f9d6885add655456b1607ad5f2d2ef741"
+    },
+    "notlar": "Thalvex Launcher, Windows 10 (1903) ve 11, 64 bit. Oyunları kurar, günceller ve açar. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
   }
 }
