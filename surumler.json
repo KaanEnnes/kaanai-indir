@@ -36,11 +36,11 @@
     "notlar": "Kör Yaratık modu, açık odalar, günün gecesi, zorluk, başarımlar, dört yeni dil, oyun kolu, hata düzeltmeleri. Oynamak için ücretsiz Thalvex hesabı gerekir."
   },
   "silent-project-android": {
-    "surum": "0.1.7",
-    "kod": 10700,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.7/SILENT-PROJECT.apk",
+    "surum": "0.1.8",
+    "kod": 10800,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.8/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "6c5b9830bc1de47219ce66899a80d1ee4afa604b7eb8310ec0c985698102c0b0"
+      "android": "c0dc84aad28083c6976327d7b55bd0ae63768d95ff8e2fb9d0b30aecdea9475a"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
