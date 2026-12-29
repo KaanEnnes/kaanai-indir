@@ -28,12 +28,12 @@
     "notlar": "Kurulum sırasında yüzde ve kalan süre görünür."
   },
   "silent-project": {
-    "surum": "0.1.7",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.7/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.9",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.9/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "d761cedccf70b65c47aebcde4a96f4a33aafc9653d0cd35f3bf3d150c8e1d01f"
+      "windows": "38a33c74b78ccec4a90f5c27bec9fb82e49ab5dabc6bac0f9d8f6c62df0a9dae"
     },
-    "notlar": "Kör Yaratık modu, açık odalar, günün gecesi, zorluk, başarımlar, dört yeni dil, oyun kolu, hata düzeltmeleri. Oynamak için ücretsiz Thalvex hesabı gerekir."
+    "notlar": "Yaratık bazen seni sürükler, uzun sessizlikte hastane kendisi başlar, aranan eşyalar parlar, misafir girişi, kaybolan eşyalar ve asansör düzeltildi."
   },
   "silent-project-android": {
     "surum": "0.1.8",
