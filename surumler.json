@@ -34,5 +34,14 @@
       "windows": "b53b741733fd508fbfade3dc4d64cc67c9171792f175b41b69c39e38e41c6082"
     },
     "notlar": "Yüksek grafikte bellek hatası düzeldi, grafik ayarları oyunu dondurmuyor, hızlandırma. Oynamak için ücretsiz Thalvex hesabı gerekiyor."
+  },
+  "silent-project-android": {
+    "surum": "0.1.6",
+    "kod": 10600,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.6/SILENT-PROJECT.apk",
+    "sha256": {
+      "android": "d66946bacf5d49407a7daaf889e1bc08c22d64876224d103778b65fba2c65fc8"
+    },
+    "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
 }
