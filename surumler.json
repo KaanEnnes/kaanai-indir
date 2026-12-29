@@ -28,12 +28,12 @@
     "notlar": "Güvenli devam eden indirme, disk alanı uyarısı, küçük ekran, Sorun bildir."
   },
   "silent-project": {
-    "surum": "0.1.6",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.6/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.7",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.7/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "b53b741733fd508fbfade3dc4d64cc67c9171792f175b41b69c39e38e41c6082"
+      "windows": "d761cedccf70b65c47aebcde4a96f4a33aafc9653d0cd35f3bf3d150c8e1d01f"
     },
-    "notlar": "Yüksek grafikte bellek hatası düzeldi, grafik ayarları oyunu dondurmuyor, hızlandırma. Oynamak için ücretsiz Thalvex hesabı gerekiyor."
+    "notlar": "Kör Yaratık modu, açık odalar, günün gecesi, zorluk, başarımlar, dört yeni dil, oyun kolu, hata düzeltmeleri. Oynamak için ücretsiz Thalvex hesabı gerekir."
   },
   "silent-project-android": {
     "surum": "0.1.6",
