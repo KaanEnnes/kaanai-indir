@@ -20,12 +20,12 @@
     "notlar": "Tablette açılınca kapanma sorununa karşı düzeltmeler: doğal ses güvenli yükleniyor, sorun olursa Android sesine geçiyor; hata olursa nedeni Ayarlar \u003e Son hata\u0027da görünüyor."
   },
   "thalvex-launcher": {
-    "surum": "0.1.7",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/thalvex-launcher-v0.1.7/Thalvex-Launcher-Setup.exe",
+    "surum": "0.1.8",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/thalvex-launcher-v0.1.8/Thalvex-Launcher-Setup.exe",
     "sha256": {
-      "windows": "c9d173b20b7b3a37422cf573f74f2dd374c68f63b8eaf0d31ec2bdbad7c74d64"
+      "windows": "19a081db77921aac8de46c52ecf318e89f47cfe294cc09cc2e8c4caa2374514d"
     },
-    "notlar": "16 düzeltme: yarım kalan ve bozulan indirmeler, kilitli dosyalar, giriş süresi, hesap silme, küçük ekran."
+    "notlar": "Kurulum sırasında yüzde ve kalan süre görünür."
   },
   "silent-project": {
     "surum": "0.1.7",
