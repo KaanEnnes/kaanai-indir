@@ -28,11 +28,11 @@
     "notlar": "Thalvex Launcher 0.1.5, Windows 10 (1903) ve 11, 64 bit. Listeye RNG: Slayer eklendi. YouTube, Instagram ve TikTok hesaplarımız pencerenin sol altında. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
   },
   "silent-project": {
-    "surum": "0.1.5",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.5/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.6",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.6/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "ec43f1825a4ac3f02d787310a6fe2b9177450c3b0524dfb983afe31c895c4284"
+      "windows": "b53b741733fd508fbfade3dc4d64cc67c9171792f175b41b69c39e38e41c6082"
     },
-    "notlar": "Silent Project açık beta, Windows 10/11 (64 bit). Menü yazıları büyüdü ve netleşti. Ekran kartı olmayan bilgisayarlar için uyumluluk modu geldi. Yaratık öğrendiklerini saklıyor ve oyun sonunda yalnızca sayıları ortak sunucuya gönderiyor; bunu ayarlardan kapatabilirsin. Aynı odada oynamak için herkeste aynı sürüm olmalı. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
+    "notlar": "Yüksek grafikte bellek hatası düzeldi, grafik ayarları oyunu dondurmuyor, hızlandırma. Oynamak için ücretsiz Thalvex hesabı gerekiyor."
   }
 }
