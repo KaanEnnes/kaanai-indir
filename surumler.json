@@ -20,12 +20,12 @@
     "notlar": "Tablette açılınca kapanma sorununa karşı düzeltmeler: doğal ses güvenli yükleniyor, sorun olursa Android sesine geçiyor; hata olursa nedeni Ayarlar \u003e Son hata\u0027da görünüyor."
   },
   "thalvex-launcher": {
-    "surum": "0.1.13",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/thalvex-launcher-v0.1.13/Thalvex-Launcher-Setup.exe",
+    "surum": "0.1.14",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/thalvex-launcher-v0.1.14/Thalvex-Launcher-Setup.exe",
     "sha256": {
-      "windows": "65a06c2fdefb1f982cf796d68d59fc6e89f373f8fe5cca363cbe467a36a076e7"
+      "windows": "aaea0d7c849fc80d7996379547067a56fc19e08bce2c889f1d2b21a8299ae039"
     },
-    "notlar": "Thalvex Launcher, Windows 10 (1903) ve 11, 64 bit. Ekip sayfası okul ve iş yeri ağlarında da çalışır. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
+    "notlar": "E-posta hesaplarinda dogrulama, uygunsuz ad denetimi."
   },
   "silent-project": {
     "surum": "0.1.9",
