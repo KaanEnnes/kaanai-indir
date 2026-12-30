@@ -36,11 +36,11 @@
     "notlar": "Menü net ve akıcı, kurtarıldıktan sonra koruma, koşarken daha az kayma, Ctrl tam çömeltir."
   },
   "silent-project-android": {
-    "surum": "0.1.9",
-    "kod": 10901,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.9/SILENT-PROJECT.apk",
+    "surum": "0.1.10",
+    "kod": 11001,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.10/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "401f7c516580853af97a80d56b0d819fc847bd05b0a8bcd47e58b67b973b464c"
+      "android": "f544b6a43ad13c2c2164ccfefe131121010ae90918215d5f5d959e4395199c68"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
