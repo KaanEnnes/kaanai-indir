@@ -36,11 +36,11 @@
     "notlar": "Yaratık bazen seni sürükler, uzun sessizlikte hastane kendisi başlar, aranan eşyalar parlar, misafir girişi, kaybolan eşyalar ve asansör düzeltildi."
   },
   "silent-project-android": {
-    "surum": "0.1.8",
-    "kod": 10800,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.8/SILENT-PROJECT.apk",
+    "surum": "0.1.9",
+    "kod": 10901,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.9/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "c0dc84aad28083c6976327d7b55bd0ae63768d95ff8e2fb9d0b30aecdea9475a"
+      "android": "401f7c516580853af97a80d56b0d819fc847bd05b0a8bcd47e58b67b973b464c"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
