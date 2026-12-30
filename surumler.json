@@ -20,12 +20,12 @@
     "notlar": "Tablette açılınca kapanma sorununa karşı düzeltmeler: doğal ses güvenli yükleniyor, sorun olursa Android sesine geçiyor; hata olursa nedeni Ayarlar \u003e Son hata\u0027da görünüyor."
   },
   "thalvex-launcher": {
-    "surum": "0.1.9",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/thalvex-launcher-v0.1.9/Thalvex-Launcher-Setup.exe",
+    "surum": "0.1.10",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/thalvex-launcher-v0.1.10/Thalvex-Launcher-Setup.exe",
     "sha256": {
-      "windows": "ea8af8b7c3882baa66374c92a638dc2b12cedb9358af53f4c55259989af67586"
+      "windows": "37f5170c452b4e9a6df6c09a9ad539ebea557bb5ad5c57c7748d27ebcd613b5a"
     },
-    "notlar": "SILENT PROJECT Launcher\u0027dan da misafir olarak açılabilir. Hesap silinince oyun süresi de silinir."
+    "notlar": "Launcher açıkken bir güncelleme çıkarsa Windows bildirimi gelir."
   },
   "silent-project": {
     "surum": "0.1.9",
