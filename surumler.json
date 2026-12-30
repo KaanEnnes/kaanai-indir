@@ -36,11 +36,11 @@
     "notlar": "Odalarda kırıcı isimler görünmez, kuralı bozan hesaplar odalara giremez."
   },
   "silent-project-android": {
-    "surum": "0.1.10",
-    "kod": 11001,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.10/SILENT-PROJECT.apk",
+    "surum": "0.1.11",
+    "kod": 11101,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.11/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "f544b6a43ad13c2c2164ccfefe131121010ae90918215d5f5d959e4395199c68"
+      "android": "eeea39f242dcb9479a5dd6c5b73745ee2e8d7b61a370646eea2496aca6aa948f"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
