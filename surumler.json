@@ -28,12 +28,12 @@
     "notlar": "E-posta hesaplarinda dogrulama, uygunsuz ad denetimi."
   },
   "silent-project": {
-    "surum": "0.1.10",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.10/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.11",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.11/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "072d7192b4b850f5d0fc48bb2358b40108b334432d854258df643d81afe43a68"
+      "windows": "faf67ac8d3cb5e03894a0997c3355b4f4cc4524f5f6f2b971f01a552132099ea"
     },
-    "notlar": "Menü net ve akıcı, kurtarıldıktan sonra koruma, koşarken daha az kayma, Ctrl tam çömeltir."
+    "notlar": "Odalarda kırıcı isimler görünmez, kuralı bozan hesaplar odalara giremez."
   },
   "silent-project-android": {
     "surum": "0.1.10",
