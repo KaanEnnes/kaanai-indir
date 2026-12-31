@@ -28,12 +28,12 @@
     "notlar": "E-posta hesaplarinda dogrulama, uygunsuz ad denetimi."
   },
   "silent-project": {
-    "surum": "0.1.12",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.12/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.13",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.13/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "2fa43895b13f9b6aa8c67bf4e3172396f03da56b69bbe1db08d7edacf14dbfd4"
+      "windows": "2ae32d81b6d9ffd6dd60fcb1b9562013acdb0f6a9cc44deda980a24db7db9c52"
     },
-    "notlar": "Dört zorluk seviyesi, seviyeye göre daha zeki yaratıklar, üç ayrı kayıt."
+    "notlar": "Kör Yaratık modunda mikrofona bağırarak görme, VR düzeltmeleri, odada zorluk açıklaması."
   },
   "silent-project-android": {
     "surum": "0.1.12",
