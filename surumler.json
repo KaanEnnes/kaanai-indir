@@ -36,11 +36,11 @@
     "notlar": "Kör Yaratık modunda mikrofona bağırarak görme, VR düzeltmeleri, odada zorluk açıklaması."
   },
   "silent-project-android": {
-    "surum": "0.1.12",
-    "kod": 11201,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.12/SILENT-PROJECT.apk",
+    "surum": "0.1.13",
+    "kod": 11301,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.13/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "7f5c2c7009d9c815e16af89aa21d865acbd99e058ab916c6870bfb3468027938"
+      "android": "bc59d0e261190ce0776cf54c3d88e6ef6835ffb322e37947997630ab41f2b853"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
