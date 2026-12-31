@@ -36,11 +36,11 @@
     "notlar": "Yaratık yürürken arkasından eğilerek geleni duymaz, Kolay ve Orta’da vurmadan önce durup dinler; ana holün kepenkleri; telsizde karışık sesler."
   },
   "silent-project-android": {
-    "surum": "0.1.13",
-    "kod": 11301,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.13/SILENT-PROJECT.apk",
+    "surum": "0.1.15",
+    "kod": 11501,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.15/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "bc59d0e261190ce0776cf54c3d88e6ef6835ffb322e37947997630ab41f2b853"
+      "android": "173e1f93543293182d4f89801728b130716ef361f2aa3685a771eb5dc27693ab"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
