@@ -28,12 +28,12 @@
     "notlar": "Thalvex Launcher 0.1.16, Windows 10 (1903) ve 11, 64 bit. Stüdyo sayfasında SILENT PROJECT oynanma sayıları görünür. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
   },
   "silent-project": {
-    "surum": "0.1.13",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.13/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.14",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.14/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "2ae32d81b6d9ffd6dd60fcb1b9562013acdb0f6a9cc44deda980a24db7db9c52"
+      "windows": "8484704fda558ac642fc3b806e850b49d2857cc86b0e5002784be6a890028d5d"
     },
-    "notlar": "Kör Yaratık modunda mikrofona bağırarak görme, VR düzeltmeleri, odada zorluk açıklaması."
+    "notlar": "Oyuncu kuralları oyunun içinde, menüde Launcher bağlantısı, açılış sayaçları internetsizken de tutulur."
   },
   "silent-project-android": {
     "surum": "0.1.13",
