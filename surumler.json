@@ -36,11 +36,11 @@
     "notlar": "Dört zorluk seviyesi, seviyeye göre daha zeki yaratıklar, üç ayrı kayıt."
   },
   "silent-project-android": {
-    "surum": "0.1.11",
-    "kod": 11101,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.11/SILENT-PROJECT.apk",
+    "surum": "0.1.12",
+    "kod": 11201,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.12/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "eeea39f242dcb9479a5dd6c5b73745ee2e8d7b61a370646eea2496aca6aa948f"
+      "android": "7f5c2c7009d9c815e16af89aa21d865acbd99e058ab916c6870bfb3468027938"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
