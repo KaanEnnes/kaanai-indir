@@ -28,12 +28,12 @@
     "notlar": "Thalvex Launcher 0.1.16, Windows 10 (1903) ve 11, 64 bit. Stüdyo sayfasında SILENT PROJECT oynanma sayıları görünür. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
   },
   "silent-project": {
-    "surum": "0.1.17",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.17/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.18",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.18/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "25f70b07361644c907f98967e7661e8ac32d36747e0f26761cc4b50c6fc728c3"
+      "windows": "1d05420931199f7767b6138abde356f697cbafba29573dd5959cbe335378e6d9"
     },
-    "notlar": "Finalde yeşil dolap yük asansörünün yolunu kesmiyor. Üçüncü kattaki terasta havada asılı duran ışık düzeldi. 0.1.16 ile gelenlerin hepsi bunun da içinde."
+    "notlar": "Başhekim koşanı ve gürültüyü duyuyor, duvarlara takılmıyor. Bakmayınca yürüyen hasta iki tane olabiliyor. Kör yaratık art arda en fazla iki kez vuruyor. İkinci katta filmler ışıklı kutunun önünde, aletler ameliyathanede. Arka plan sesi kısıldı."
   },
   "silent-project-android": {
     "surum": "0.1.15",
