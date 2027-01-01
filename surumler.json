@@ -36,11 +36,11 @@
     "notlar": "Başhekim koşanı ve gürültüyü duyuyor, duvarlara takılmıyor. Bakmayınca yürüyen hasta iki tane olabiliyor. Kör yaratık art arda en fazla iki kez vuruyor. İkinci katta filmler ışıklı kutunun önünde, aletler ameliyathanede. Arka plan sesi kısıldı."
   },
   "silent-project-android": {
-    "surum": "0.1.20",
-    "kod": 12001,
-    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.20/SILENT-PROJECT.apk",
+    "surum": "0.1.21",
+    "kod": 12101,
+    "android": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-android-v0.1.21/SILENT-PROJECT.apk",
     "sha256": {
-      "android": "de69f71055981ed60a244baf245b1e076a2552e884a1dca772d6e1d1150fd3d8"
+      "android": "4d9c227850f4e50e3b1c3a9e181bac0dfa2f52d2785514f29267a389a2e74e91"
     },
     "notlar": "Android sürümü (açık beta). Android 10 ve üstü, Vulkan destekli telefon ve tabletler."
   }
