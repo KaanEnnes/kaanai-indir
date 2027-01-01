@@ -28,12 +28,12 @@
     "notlar": "Thalvex Launcher 0.1.16, Windows 10 (1903) ve 11, 64 bit. Stüdyo sayfasında SILENT PROJECT oynanma sayıları görünür. Program imzalı olmadığı için Windows ilk açılışta uyarı gösterebilir."
   },
   "silent-project": {
-    "surum": "0.1.18",
-    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.18/SILENT-PROJECT-Setup.exe",
+    "surum": "0.1.21",
+    "windows": "https://github.com/KaanEnnes/kaanai-indir/releases/download/silent-project-v0.1.21/SILENT-PROJECT-Setup.exe",
     "sha256": {
-      "windows": "1d05420931199f7767b6138abde356f697cbafba29573dd5959cbe335378e6d9"
+      "windows": "15f37c8bcbb9a7e21711bef21e09ec5b233eaadfbd85b033cb950c276e937eac"
     },
-    "notlar": "Başhekim koşanı ve gürültüyü duyuyor, duvarlara takılmıyor. Bakmayınca yürüyen hasta iki tane olabiliyor. Kör yaratık art arda en fazla iki kez vuruyor. İkinci katta filmler ışıklı kutunun önünde, aletler ameliyathanede. Arka plan sesi kısıldı."
+    "notlar": "Yaratık modunda oda sahibi de yaratık olabiliyor. Yaratık etrafına saldırıyor, tuşla kükrüyor, kaçana yetişebiliyor ve saklananı dışarı atıyor. Turun başında bir arkadaşın bina dışında kalması düzeltildi. Hikâyede korkutma olayı merdiven kepengini kapatıp yolu kesmiyor. Telefon düğmeleriyle kamera, çantada yedek pil varken de basılı tutunca şarj oluyor."
   },
   "silent-project-android": {
     "surum": "0.1.21",
